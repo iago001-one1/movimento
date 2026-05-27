@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #282c34;
+    height: 100vh;
+    overflow: hidden; /* Evita que barras de rolagem apareçam */
+}
+
+#quadrado {
+    width: 60px;
+    height: 60px;
+    background-color: #61dafb;
+    border-radius: 8px;
+    
+    /* Posição absolute é necessária para mover o elemento pelo JS */
+    position: absolute; 
+    top: 100px;
+    left: 100px;
+}
