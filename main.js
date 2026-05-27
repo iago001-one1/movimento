@@ -4,7 +4,7 @@ let posX = 100;
 let posY = 100;
 const velocidade = 6;
 
-const teclas = {};
+const teclas = {}; // cria um objeto e salva as teclas pressionadas nele
 
 // Captura qualquer tecla pressionada
 window.addEventListener('keydown', (e) => {
